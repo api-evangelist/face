@@ -1,4 +1,4 @@
-# Face
+# Face++
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Face++ (Face Plus Plus) provides a comprehensive suite of facial recognition, computer vision, and AI-powered APIs and SDKs. Their platform offers capabilities such as face detection, comparison, search, landmark detection, emotion and beauty scoring, liveness detection, body and gesture recognition, OCR, and industry-specific solutions for fintech, security, and digital banking. Developers can integrate these services via RESTful APIs and language-specific SDKs for rapid deployment across web, mobile, and enterprise applications.
+Face++ provides advanced facial recognition, detection, and analysis APIs for developers to integrate computer vision capabilities into applications. Their platform offers services such as face detection, attribute analysis, emotion recognition, skin health evaluation, and 3D face modeling, supporting a wide range of industries including security, retail, and healthcare. The company emphasizes privacy compliance and provides SDKs for multiple languages.
 
-**Areas:** Facial Recognition · Identity Verification · Computer Vision · KYC · Access Control · Biometric Payments · Body Detection
+**Areas:** Company · FacialRecognition · ComputerVision · AI · SDK
 
-## Face on APIs.io
+## Face++ on APIs.io
 
-Everything profiled for Face is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/face/](https://apis.io/providers/face/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Face++ is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/face/](https://apis.io/providers/face/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
-- [Face++ API](https://apis.io/apis/face/face-api/) — Face++ provides facial recognition, computer vision, and AI-powered APIs. Documentation is available at the pricing page.
+- [Face++](https://apis.io/apis/face/face/) — Face++ provides facial recognition and analysis APIs.
 
 ### Published properties
 
@@ -84,23 +84,24 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Face Domain Security](https://apis.io/security/face/face-domain-security/)
-- [Face Vulnerability Disclosure](https://apis.io/security/face/face-vulnerability-disclosure/)
+- [Face++ Domain Security](https://apis.io/security/face/face-domain-security/)
+- [Face++ Vulnerability Disclosure](https://apis.io/security/face/face-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.faceplusplus.com/)
+- [Website](https://www.faceplusplus.com)
+- [Documentation](https://console.faceplusplus.com/documents/6329584)
 - [Pricing](https://www.faceplusplus.com/v2/pricing/)
-- [Blog](https://www.faceplusplus.com/blog)
+- [Blog](https://www.faceplusplus.com/blog/)
 - [Security](https://clarity.com/vdp)
 - [Privacy policy](https://www.faceplusplus.com/privacy-policy/)
 - [GitHub](https://github.com/FacePlusPlus)
 
 ## API Evangelist rating
 
-**Kin Score 11.5** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 16.2** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -108,10 +109,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 14.3 |
-| Developer ergonomics | 9.5 |
+| Developer ergonomics | 28.6 |
 | Access clarity | 17.0 |
 
-**Agent readiness 4.1** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -127,7 +128,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -142,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 12.9** — Payments
+**Regulatory alignment 14.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/face/](https://apis.io/providers/face/).
 
@@ -150,7 +151,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Face: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Face++: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
